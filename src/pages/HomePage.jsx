@@ -155,7 +155,13 @@ export default function HomePage({
         <div className="ijaro-banner-bottom">
           <div className="ijaro-banner-bottom-grid">
             <div className="ijaro-banner-img">
-              <img src={COMPANY.aboutImage} alt={`${COMPANY.name} global export showcase`} />
+              <img
+                src={COMPANY.aboutImage}
+                alt={`${COMPANY.name} global export showcase`}
+                loading="eager"
+                fetchPriority="high"
+                decoding="sync"
+              />
             </div>
             <div className="ijaro-banner-right-content">
               <p className="mb-20">
@@ -304,6 +310,8 @@ export default function HomePage({
                     <img
                       src={slide.image}
                       alt={slide.title}
+                      loading="lazy"
+                      decoding="async"
                       onError={(e) => {
                         e.currentTarget.src = slide.fallbackImage;
                       }}
@@ -341,7 +349,7 @@ export default function HomePage({
                         className="ijaro-cert-badge"
                         title={`${cert.name} — ${cert.tag}`}
                       >
-                        <img src={cert.logo} alt={cert.name} />
+                        <img src={cert.logo} alt={cert.name} loading="lazy" decoding="async" />
                       </div>
                     ))}
                   </div>
@@ -355,7 +363,12 @@ export default function HomePage({
 
               <div className="ijaro-about-right">
                 <div className="ijaro-about-img">
-                  <img src={COMPANY.heroImage} alt="Trishu Group quality inspection and export" />
+                  <img
+                    src={COMPANY.heroImage}
+                    alt="Trishu Group quality inspection and export"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </div>
               </div>
             </div>
@@ -368,7 +381,7 @@ export default function HomePage({
         <div className="container-fluid-one">
           <div className="testimonial-card">
             <div className="testimonial-img">
-              <img src={currentTesti.img} alt={currentTesti.name} />
+              <img src={currentTesti.img} alt={currentTesti.name} loading="lazy" decoding="async" />
             </div>
             <div className="testimonial-content">
               <span className="quote-kicker">What Our Customers Say</span>

@@ -38,7 +38,7 @@ export const DIVISIONS = [
     shortTitle: 'Spices & Agro Commodities',
     description:
       'Whole & ground spices, oil seeds, herbs, and agricultural produce sourced directly from major farming regions in Gujarat and across India.',
-    image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&fm=webp&w=960&q=70',
     fallbackImage: '/images/turmeric.webp',
     items: [
       'Turmeric Powder (High Curcumin 3.5%+)',
@@ -59,7 +59,7 @@ export const DIVISIONS = [
     shortTitle: 'Ceramics, Sanitaryware & Tiles',
     description:
       'Export-grade ceramic tiles, vitrified slabs, and modern sanitaryware engineered for durability, style, and international project standards.',
-    image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&fm=webp&w=960&q=70',
     fallbackImage: '/images/about-us.webp',
     items: [
       'Glazed Vitrified Tiles (GVT / PGVT)',
@@ -77,7 +77,7 @@ export const DIVISIONS = [
     shortTitle: 'Hardware, PVC & CPVC Pipes',
     description:
       'Architectural hardware and industrial-grade PVC & CPVC piping systems designed for long-lasting infrastructure and construction needs.',
-    image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&fm=webp&w=960&q=70',
     fallbackImage: '/images/hero-poster.webp',
     items: [
       'PVC & CPVC Plumbing Pipes',
@@ -95,7 +95,7 @@ export const DIVISIONS = [
     shortTitle: 'Chemical Products',
     description:
       'Consistent, compliance-verified chemical products sourced from audited Indian manufacturers for commercial and industrial buyers worldwide.',
-    image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&fm=webp&w=960&q=70',
     fallbackImage: '/images/about-us.webp',
     items: [
       'Industrial Grade Chemicals',
@@ -213,7 +213,7 @@ export const FEATURED_PRODUCTS = [
     hsCode: 'HS 690721',
     specs: '600x600 / 600x1200 / 800x1600 mm | Glossy & Matt',
     packaging: 'Wooden Pallets & Export Cartons',
-    image: 'https://images.unsplash.com/photo-1615971677499-5467cbab01c0?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1615971677499-5467cbab01c0?auto=format&fit=crop&fm=webp&w=720&q=70',
     fallbackImage: '/images/about-us.webp',
     shortDesc:
       'Precision-crafted porcelain vitrified tiles available in marble, stone, and contemporary finishes for global projects.',
@@ -229,7 +229,7 @@ export const FEATURED_PRODUCTS = [
     hsCode: 'HS 691010',
     specs: 'One-Piece WCs, Wash Basins & Cisterns | Anti-Bacterial Glaze',
     packaging: '5-Ply Export Cartons & Palletized Loading',
-    image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&fm=webp&w=720&q=70',
     fallbackImage: '/images/about-us.webp',
     shortDesc:
       'Modern ceramic sanitaryware including one-piece closets, designer basins, and water-saving bathware suites.',
@@ -245,7 +245,7 @@ export const FEATURED_PRODUCTS = [
     hsCode: 'HS 391723',
     specs: 'SDR 11 / 13.5 & Sch 40/80 | Pressure Tested',
     packaging: 'Reinforced Bundles & Container-Safe Crates',
-    image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&fm=webp&w=720&q=70',
     fallbackImage: '/images/hero-poster.webp',
     shortDesc:
       'Corrosion-resistant PVC and hot-water-rated CPVC piping systems engineered for long-lasting infrastructure projects.',
@@ -261,7 +261,7 @@ export const FEATURED_PRODUCTS = [
     hsCode: 'HS 830241',
     specs: 'SS 304 / Brass Finishes | Corrosion Resistant',
     packaging: 'Individual Inner Boxes & Master Cartons',
-    image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&fm=webp&w=720&q=70',
     fallbackImage: '/images/hero-poster.webp',
     shortDesc:
       'Durable stainless steel and brass door handles, hinges, locks, and utility fittings for residential and commercial builds.',
@@ -277,7 +277,7 @@ export const FEATURED_PRODUCTS = [
     hsCode: 'HS 28 / 29 Series',
     specs: 'COA & MSDS Verified | Custom Assay Grades',
     packaging: 'UN-Certified Drums, HDPE Bags & IBC Totes',
-    image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&fm=webp&w=720&q=70',
     fallbackImage: '/images/about-us.webp',
     shortDesc:
       'Compliance-verified industrial and processing chemicals sourced from audited Indian plants for global B2B buyers.',
@@ -362,19 +362,19 @@ export const GALLERY_SLIDES = [
   {
     title: 'Global Ocean Freight & Container Loading',
     subtitle: 'FCL & LCL dispatches to 30+ countries',
-    image: 'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&fm=webp&w=760&q=70',
     fallbackImage: '/images/hero-poster.webp',
   },
   {
     title: 'Premium Spice Grading & Processing',
     subtitle: 'Gujarat, Erode & Sangli direct farm networks',
-    image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&fm=webp&w=960&q=70',
     fallbackImage: '/images/turmeric.webp',
   },
   {
     title: 'Export-Ready Warehousing & Packaging',
     subtitle: 'Humidity-controlled storage & palletizing',
-    image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&fm=webp&w=760&q=70',
     fallbackImage: '/images/about-us.webp',
   },
   {
@@ -453,7 +453,7 @@ export const TESTIMONIALS = [
     name: 'Rajesh Patel',
     role: 'Import Director',
     location: 'Kuala Lumpur, Malaysia',
-    img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80',
+    img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&fm=webp&w=320&q=70',
     stars: 5,
     quote1:
       'Trishu Group has been our trusted agro supplier. Their recent container dispatch to Malaysia arrived in perfect condition with 100% purity and fast customs clearance.',
@@ -464,7 +464,7 @@ export const TESTIMONIALS = [
     name: 'Sofia Martinez',
     role: 'Procurement Head',
     location: 'Valencia, Spain',
-    img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80',
+    img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&fm=webp&w=320&q=70',
     stars: 5,
     quote1:
       'Their strict quality control and direct export management give us complete confidence in every ocean container of spices & oil seeds we receive.',
@@ -475,7 +475,7 @@ export const TESTIMONIALS = [
     name: 'Ahmed Al-Mansoor',
     role: 'CEO & Founder',
     location: 'Riyadh, Saudi Arabia',
-    img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80',
+    img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&fm=webp&w=320&q=70',
     stars: 5,
     quote1:
       'From whole ground spices to sesame seeds, every single dispatch from Trishu Group meets top international standards. Their professionalism and export speed are unmatched.',

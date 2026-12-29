@@ -166,7 +166,7 @@ export function AboutPage({ onNavigate, certs = CERTIFICATIONS }) {
               {certs.map((cert) => (
                 <div key={cert.id} className="ijaro-dark-cert-card">
                   <div className="ijaro-cert-badge" style={{ height: 56, padding: '8px 14px' }}>
-                    <img src={cert.logo} alt={cert.name} style={{ maxHeight: 38, maxWidth: 84 }} />
+                    <img src={cert.logo} alt={cert.name} loading="lazy" decoding="async" style={{ maxHeight: 38, maxWidth: 84 }} />
                   </div>
                   <span className="cert-code">{cert.code}</span>
                   <h5>{cert.name}</h5>
@@ -328,6 +328,8 @@ export function ProductsPage({
                   <img
                     src={prod.image}
                     alt={prod.title}
+                    loading="lazy"
+                    decoding="async"
                     onError={(e) => {
                       e.currentTarget.src = prod.fallbackImage || '/images/about-us.webp';
                     }}
